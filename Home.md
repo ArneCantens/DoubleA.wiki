@@ -1,4 +1,4 @@
-Welcome to the DoubleAA wiki!
+Welcome to the DoubleA wiki!
 
 
 
