@@ -7,12 +7,19 @@ Hoe werkt dit?
 Als gebruiker stuurt u uw punten door naar ons, en wij geven die dan in! Daarna kan u uw punten bekijken. Het gemiddelde van alle punten wordt dan berekend en er wordt en algemene letter toegewezen tussen A en E met extra uitleg over wat die letters betekenen. 
 
 Wat moeten we doen voor dit programma:
+
 De gemeenschappelijke taal maken.
+
 De rules, actions en states vinden.
+
 Welke klassen maken?
+
 Welke klassen verbinden?
+
 Welke properties hebben de klassen?
+
 Welke methods hebben de klassen?
+
 Teken de klasse-diagrammen.
 
 Created By Anton & Arne
