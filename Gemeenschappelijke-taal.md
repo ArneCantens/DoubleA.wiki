@@ -2,11 +2,6 @@
 * Leerling: Een persoon die zijn/haar punten kan bekijken.
 
 * Punt: De uitslag van een test. Dit kan een A, B, C, D of E zijn.
-* * A : De leerling beheerst de leerstof uitstekend, dit komt overeen met 5 punten in ons programma.
-* * B : De leerling beheerst de leerstof goed tot zeer goed, dit komt overeen met 4 punten in ons programma.
-* * C : De leerling beheerst de leerstof meer dan voldoende, dit komt overeen met 3 punten in ons programma.
-* * D : De leerling beheerst de leerstof voldoende, dit komt overeen met 2 punten in ons programma.
-* * E : De leerling beheerst de leerstof onvoldoende, dit komt overeen met 1 punt in ons programma.
 
 * Gemiddelde: Alle punten worden samen gerekend en die som delen we door het aantal resultaten.
 
@@ -15,6 +10,11 @@
 ***
 # Rules
 * Maar 1 resultaat per vak. 
+* A : De leerling beheerst de leerstof uitstekend, dit komt overeen met 5 punten in ons programma.
+* B : De leerling beheerst de leerstof goed tot zeer goed, dit komt overeen met 4 punten in ons programma.
+* C : De leerling beheerst de leerstof meer dan voldoende, dit komt overeen met 3 punten in ons programma.
+* D : De leerling beheerst de leerstof voldoende, dit komt overeen met 2 punten in ons programma.
+* E : De leerling beheerst de leerstof onvoldoende, dit komt overeen met 1 punt in ons programma.
 
 ***
 # Actions
