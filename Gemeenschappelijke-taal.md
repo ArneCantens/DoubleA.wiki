@@ -14,14 +14,14 @@
 
 ***
 # Rules
-
+* Maar 1 resultaat per vak. 
 
 ***
 # Actions
-* Je gemiddelde zijn alle punten samen.
+* Het gemiddelde is alle punten samen.
 * Het gemiddelde wordt berekend.
 
 ***
 # States
-* Je feedback
-* Je gemiddelde
+* De leerling krijgt feedback te zien.
+* De leerling krijgt het gemiddelde te zien. 
