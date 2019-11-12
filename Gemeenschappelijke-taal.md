@@ -1,11 +1,13 @@
 # Concepten
+* Puntensysteem: Het systeem dat punten bijhoudt voor de leerling. 
+
 * Leerling: Een persoon die zijn/haar punten kan bekijken.
 
-* Rapport: Een persoon die zijn/haar punten kan bekijken.
+* Rapport: Resultaten van alle vakken van een leerling.
 
-* Punt: De uitslag van een test. Dit kan een A, B, C, D of E zijn.
+* Resultaat: De uitslag van een test. Dit kan een A, B, C, D of E zijn.
 
-* Gemiddelde: Alle punten worden samen gerekend en die som delen we door het aantal resultaten.
+* Toets: Een opdracht om de vaardigheden van een leerling te controleren. 
 
 * Extra uitleg: geeft feedback op de resultaten die een leerling behaalt.
 
