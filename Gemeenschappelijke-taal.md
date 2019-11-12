@@ -1,6 +1,8 @@
 # Concepten
 * Leerling: Een persoon die zijn/haar punten kan bekijken.
 
+* Rapport: Een persoon die zijn/haar punten kan bekijken.
+
 * Punt: De uitslag van een test. Dit kan een A, B, C, D of E zijn.
 
 * Gemiddelde: Alle punten worden samen gerekend en die som delen we door het aantal resultaten.
