@@ -7,11 +7,12 @@
 
 ***
 # Rules
-* Het gemiddelde wordt berekend.
+
 
 ***
 # Actions
 * Je gemiddelde zijn alle punten samen.
+* Het gemiddelde wordt berekend.
 
 ***
 # States
