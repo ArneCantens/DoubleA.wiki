@@ -3,6 +3,8 @@
 
 * Leerling: Een persoon die zijn/haar punten kan bekijken.
 
+* Vakken : 
+
 * Rapport: Resultaten van alle vakken van een leerling.
 
 * Resultaat: De uitslag van een test. Dit kan een A, B, C, D of E zijn.
@@ -27,5 +29,3 @@
 
 ***
 # States
-* De leerling krijgt feedback te zien.
-* De leerling krijgt het gemiddelde te zien. 
