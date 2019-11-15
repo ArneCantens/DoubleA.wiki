@@ -3,7 +3,7 @@
 
 * Leerling: Een persoon die zijn/haar punten kan bekijken.
 
-* Vakken : 
+* Vakken : Delen van een studie/ programma die leerlingen volgen op school.
 
 * Rapport: Resultaten van alle vakken van een leerling.
 
