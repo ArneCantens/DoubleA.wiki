@@ -21,10 +21,10 @@
 * C : De leerling beheerst de leerstof meer dan voldoende, dit komt overeen met 3 punten in ons programma.
 * D : De leerling beheerst de leerstof voldoende, dit komt overeen met 2 punten in ons programma.
 * E : De leerling beheerst de leerstof onvoldoende, dit komt overeen met 1 punt in ons programma.
+* Het gemiddelde is alle punten samen.
 
 ***
 # Actions
-* Het gemiddelde is alle punten samen.
 * Het gemiddelde wordt berekend.
 
 ***
