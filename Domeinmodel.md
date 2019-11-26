@@ -1,1 +1,1 @@
-![](bin11.piustien.net/kerst/Klassendiagram.jpg)
+![](http://bin11.piustien.net/kerst/Klassendiagram.jpg)
