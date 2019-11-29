@@ -11,6 +11,8 @@
 
 * Toets: Een opdracht om de vaardigheden van een leerling te controleren. 
 
+* Extra uitleg: Uitleg die je krijgt bij een resultaat.
+
 ***
 # Rules
 * Maar 1 resultaat per vak. 
