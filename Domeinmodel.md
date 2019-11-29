@@ -1,1 +1,1 @@
-![](http://bin11.piustien.net/Kerstexamen/Domeinmodel.jpg)
+![](http://bin11.piustien.net/Kerstexamen/Klassediagram.jpg)
