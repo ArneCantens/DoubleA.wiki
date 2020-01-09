@@ -1,1 +1,1 @@
-![](http://bin11.piustien.net/Kerstexamen/Klassendiagram.jpg)
+![](https://raw.githubusercontent.com/ArneCantens/DoubleA/master/Kerstexamen/Klassendiagram.jpg)
