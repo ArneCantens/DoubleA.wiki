@@ -9,9 +9,13 @@
 
 * Resultaat: De uitslag van een test. Dit kan een A, B, C, D of E zijn.
 
-* Toets: Een opdracht om de vaardigheden van een leerling te controleren. 
+* Toets: Een opdracht om de vaardigheden van een leerling te controleren.
+
+* Taak: Een opdracht om de vaardigheden van een leerling te controleren.
 
 * Extra uitleg: Uitleg die je krijgt bij een resultaat.
+
+* Gebruiker: Persoon die zich in- en uitlogt.
 
 ***
 # Rules
@@ -26,6 +30,7 @@
 ***
 # Actions
 * Het gemiddelde wordt berekend.
+* De extra uitleg wordt getoond.
 
 ***
 # States
