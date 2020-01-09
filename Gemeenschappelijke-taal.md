@@ -15,7 +15,6 @@
 
 * Extra uitleg: Uitleg die je krijgt bij een resultaat.
 
-* Gebruiker: Persoon die zich in- en uitlogt.
 
 ***
 # Rules
