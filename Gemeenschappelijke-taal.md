@@ -1,7 +1,7 @@
 # Concepten
 * Puntensysteem: Het systeem dat punten bijhoudt voor de leerling. 
 
-* Leerling: Een gebruiker die zijn/haar punten kan bekijken.
+* Leerling: Een gebruiker die kan inloggen en zijn/haar punten kan bekijken.
 
 * Vakken : Delen van een studie/programma die leerlingen volgen op school.
 
