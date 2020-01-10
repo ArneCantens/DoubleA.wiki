@@ -33,5 +33,5 @@
 
 ***
 # States
-* Een gebruiker is ingelogt.
-* Rapport wordt getoond.
+* Een gebruiker is ingelogd.
+* Rapport is gegenereerd.
