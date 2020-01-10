@@ -21,7 +21,7 @@
 * Maar 1 resultaat per vak. 
 * A : De leerling beheerst de leerstof uitstekend, dit komt overeen met 5 punten in ons programma.
 * B : De leerling beheerst de leerstof goed tot zeer goed, dit komt overeen met 4 punten in ons programma.
-* C : De leerling beheerst de leerstof meer dan voldoende, dit komt overeen met 3 punten in ons programma.
+* C : De leerling beheerst de leerstof meer dan voldoende maar er kunnen nog wat tekorten zijn, dit komt overeen met 3 punten in ons programma.
 * D : De leerling beheerst de leerstof voldoende, dit komt overeen met 2 punten in ons programma.
 * E : De leerling beheerst de leerstof onvoldoende, dit komt overeen met 1 punt in ons programma.
 * De punten worden afgerond naar beneden tenzij het boven een half zit.
