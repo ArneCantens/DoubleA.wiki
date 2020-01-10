@@ -29,7 +29,7 @@
 ***
 # Actions
 * Het gemiddelde wordt berekend.
-* De extra uitleg wordt getoond.
+* De commentaar wordt getoond.
 
 ***
 # States
