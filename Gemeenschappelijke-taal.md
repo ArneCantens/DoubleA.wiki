@@ -13,7 +13,7 @@
 
 * Taak: Een opdracht om de vaardigheden van een leerling te controleren.
 
-* Extra uitleg: Uitleg die je krijgt bij een resultaat.
+* Commentaar: Uitleg die je krijgt bij een resultaat.
 
 
 ***
