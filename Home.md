@@ -8,3 +8,5 @@ Als leerling moet u inloggen en daarna simpelweg zijn punten ingeven. Al de leer
 
 
 Created By Anton & Arne
+
+registreren, 2 verschillende gebruikers
