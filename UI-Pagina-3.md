@@ -7,4 +7,4 @@
 ## Basisstructuur
 ![](http://bin11.piustien.net/Screenshots/UI3.png)
 
-## Knoppenbalk
+## Inhoud
