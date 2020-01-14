@@ -6,3 +6,5 @@
 
 ## Basisstructuur
 ![](http://bin11.piustien.net/Screenshots/UI2.png)
+
+## Inhoud
